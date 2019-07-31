@@ -1,5 +1,6 @@
 After customizing the kernel by following the below instructions, you can either bitbake your complete image (e.g. `console-extraimage`) and the updated kernel will be used, or you can bitbake the kernel alone by running `"bitbake linux-fslc"` (see the Build Yocto from source code page for the initial Yocto setup and for more info on using bitbake).
-##Configuring the kernel
+
+## Configuring the kernel
 The default kernel configuration file used by Yocto is part of the kernel source tree and is located at:
 ```
 ~/somlabs/sources/meta-somlabs/recipes-kernel/linux/linux-fslc
