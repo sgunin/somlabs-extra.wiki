@@ -27,4 +27,17 @@ To make the kernel recipe use this configuration permanently, you can do either 
 
 Copy your defconfig:
 ```
+$ cd ../sources/meta-somlabs-extra
+$ mkdir -p recipes-kernel/linux/files
+cp  ~/somlabs/tmp/work/visionsom6ull-poky-linux-gnueabi/linux-fslc/4.20+gitAUTOINC+bf414f71d7-r0/build/defconfig recipes-kernel/linux/files/custom_defconfig
+```
+Create a `linux-fslc_%.bbappend` file:
+```
+$ vi recipes-kernel/linux/linux-fslc_%.bbappend
+```
+and append the following to it:
+```
+FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
+SRC_URI += "file://custom_defconfig"
+KERNEL_DEFCONFIG_var-som-mx6 = "${WORKDIR}/custom_defconfig"
 ```
