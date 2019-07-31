@@ -22,3 +22,8 @@ $ bitbake -c savedefconfig linux-fslc
 The defconfig file is saved to `~/somlabs/tmp/work/visionsom6ull-poky-linux-gnueabi/linux-fslc/4.20+gitAUTOINC+bf414f71d7-r0/build/defconfig`.
 
 To make the kernel recipe use this configuration permanently, you can do either of the following:
+* Use any of the three methods described in the **Making changes in the source code** section below to overwrite the default configuration file in the source tree, and replace it with the above defconfig.
+* Make the kernel recipe use the defconfig from outside of the source tree:
+Copy your defconfig:
+```
+```
