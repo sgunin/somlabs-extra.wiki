@@ -42,4 +42,5 @@ and append the following to it:
 FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 SRC_URI += "file://custom_defconfig"
 KERNEL_DEFCONFIG_var-som-mx6 = "${WORKDIR}/custom_defconfig"
+COMPATIBLE_MACHINE = "(visionsom6ull)"
 ```
