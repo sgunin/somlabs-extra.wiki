@@ -31,7 +31,7 @@ Copy your defconfig:
 ```
 $ cd ~/somlabs/sources/meta-somlabs-extra
 $ mkdir -p recipes-kernel/linux/files
-cp  ~/somlabs/tmp/work/visionsom6ull-poky-linux-gnueabi/linux-fslc/4.20+gitAUTOINC+bf414f71d7-r0/build/defconfig recipes-kernel/linux/files/custom_defconfig
+$ cp  ~/somlabs/tmp/work/visionsom6ull-poky-linux-gnueabi/linux-fslc/4.20+gitAUTOINC+bf414f71d7-r0/build/defconfig recipes-kernel/linux/files/custom_defconfig
 ```
 Create a `linux-fslc_%.bbappend` file:
 ```
