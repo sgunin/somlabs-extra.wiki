@@ -1,3 +1,8 @@
+Configure build environment [Build SomLabs Yocto release](https://github.com/sgunin/somlabs-bsp/wiki/Build-SomLabs-Yocto-release):
+```
+$ cd ~/somlabs
+$ . setup-environment build
+```
 The default kernel configuration file used by Yocto is part of the kernel source tree and is located at:
 ```
 ~/somlabs/sources/meta-somlabs/recipes-kernel/linux/linux-fslc
